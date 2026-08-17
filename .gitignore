@@ -1,0 +1,34 @@
+# 竞赛题目、数据与产出 —— 不入库
+题目/
+数据/
+求解/
+论文/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.rar
+
+# LaTeX 编译中间产物
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.obsidian/
+.DS_Store
+Thumbs.db
+desktop.ini
