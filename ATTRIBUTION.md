@@ -40,7 +40,7 @@
 [**llm-judge-rubric**](https://github.com/KAIisfireKING/llm-judge-rubric) —— 本流水线 Step 2 / Step 5 所用评审员的 rubric 全文、多模型交叉评测实证、AI 产出验收纪律。两个仓库可独立阅读：
 
 - `llm-judge-rubric` 回答"**怎么评**"——评分细则、判分立场、证据规则、锚点校准
-- `agent-funnel`（本仓库）回答"**怎么把评审接进生产环路**"——漏斗、宪法、过程监督、反馈闭环
+- `multi-agent-funnel`（本仓库）回答"**怎么把评审接进生产环路**"——漏斗、宪法、过程监督、反馈闭环
 
 ---
 

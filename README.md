@@ -1,4 +1,4 @@
-# agent-funnel
+# multi-agent-funnel
 
 **把大模型的输出方差当资源，而不是当缺陷。**
 
